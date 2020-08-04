@@ -6,3 +6,4 @@
 
 1. [radartutorial.eu](https://www.radartutorial.eu/02.basics/Frequency%20Modulated%20Continuous%20Wave%20Radar.en.html)
 1. [Stochastic Geometry Methods for Modelling Automotive Radar Interference](https://arxiv.org/pdf/1607.02434.pdf)
+1. [Doppler Estimation](https://www.phys.uconn.edu/~gibson/Notes/Section6_3/Sec6_3.htm)
